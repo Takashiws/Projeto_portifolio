@@ -1,0 +1,73 @@
+.txt-topo-site {
+    color: white;
+    font-size: 50px;
+    padding-bottom: 200px;
+}
+
+.txt-topo-site p {
+    font-size: 0.5em;
+}
+
+.ponto {
+    font-size: 250px;
+    background-image: linear-gradient(to right, #6fbaff, #8f9aff, #aa7fff, #c56aff, #e05aff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.topo-do-site {
+    
+
+    
+}
+
+.circulo-topo-site {
+   width: 300px;         /* Tamanho do círculo */
+  height: 300px;
+  border-radius: 50%;   /* Torna a div redonda */
+  overflow: hidden;     /* Garante que a imagem fique dentro do círculo */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* background-image: linear-gradient(110deg, #4a89c6, #635fbf, #7c4fd1, #963fc1, #a837b0); */
+  background-image: linear-gradient(110deg, #5d97c8, #766bc4, #8a5ccc, #9a53bc, #b15ab0);
+  margin: auto;
+  border: 4px solid rgb(126, 94, 175);
+  box-shadow:0px 20px 60px rgba(11, 137, 233, 0.295);
+  flex-shrink: 0;
+  position: relative;
+  animation: animacao 1s ease-in-out infinite alternate;
+  
+  
+}
+
+.anel-circulo {
+  width: 340px; /* ligeiramente maior que o círculo */
+  height: 340px;
+  border-radius: 50%;
+  border: 1px solid rgb(107, 61, 207);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: auto;
+  flex-shrink: 0;
+  position: relative;
+  
+ 
+   
+}
+
+.circulo-topo-site img {
+width: 140%;
+  height: 140%;
+  object-fit: cover;
+  margin-left: 120px;
+}
+@keyframes animacao {
+  0%{
+    transform: scale(1);
+  }
+  100%{
+    transform: scale(1.035);
+  }
+}

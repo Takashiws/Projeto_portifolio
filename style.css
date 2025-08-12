@@ -1,0 +1,260 @@
+/*ESTILO GERAL*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:'resolve';
+}
+
+body {
+    background-color: #0b0d1a;
+    height: 100vh;
+}
+
+.interface {
+    max-width: 1600px;
+    margin: 0 auto;
+}
+
+
+
+.flex {
+    display: flex;
+    height: 650px;
+    justify-content: center;
+    gap: 30px;
+    justify-content: flex-start;
+   
+}
+
+/* ESTILO DO CABEÇALHO */
+
+header {
+    padding: 40px 4%;
+}
+
+.nomeMenu {
+    color: white;
+}
+
+header > .interface {
+    display: flex;
+    align-items: center;
+    justify-content:space-between;
+
+}
+
+header  a {
+    color: white;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 18px;
+}
+
+
+header nav ul {
+    list-style-type: none;
+}
+
+header nav ul li {
+display: inline-block;
+padding:40px;
+margin-right: 30px;
+}
+
+.btn-contato button{
+padding: 20px 45px ;
+font-size: 20px;
+font-weight: bolder;
+background-image:linear-gradient(to right,#4a89c6, #635fbf, #7c4fd1, #963fc1, #a837b0);
+border-radius: 40px;
+box-shadow:0px 15px 40px rgba(11, 137, 233, 0.208);
+color:white;
+letter-spacing: 0.07em;
+width: 300px;
+height: 80px;
+
+
+}
+
+.btn-cv button {
+padding: 20px 45px ;
+font-size: 20px;
+font-weight: bolder;
+background-image:linear-gradient(to right,#4a89c6, #635fbf, #7c4fd1, #963fc1, #a837b0);
+border-radius: 40px;
+box-shadow:0px 15px 40px rgba(11, 137, 233, 0.192);
+color:white;
+letter-spacing: 0.07em;
+width: 200px;
+height: 80px;
+}
+
+header a:hover {
+    color: #4996bd75;
+    transform: scale(1.10);
+    transition: 0.2s;;
+
+
+}
+section button:hover {
+    transform: scale(1.10);
+    transition: 1s;;
+}
+
+.nomeMenu {
+    font-size: 30px;
+}
+
+/* ESTILO DO TOPO DO SITE */
+
+section.topo-do-site{
+    padding: 50px 4%;
+    margin-top: 0%;
+
+}
+
+section.topo-do-site .flex {
+align-items: center;
+justify-content: center;
+gap: 90px;
+}
+
+.paragrafo-topo {
+    margin-bottom: 40px;
+    margin-top: 20px;
+}
+
+
+main h2 {
+   font-size: 60px;
+   background-image: linear-gradient(to right, #6fbaff, #8f9aff, #aa7fff, #c56aff, #e05aff);
+   -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-top: 0%;
+    padding-top: 0%;
+    margin-left: 10px;
+}
+
+main h1 {
+    margin: 0;
+    padding: 0;
+    height: 240px;
+    
+
+}
+
+main h3 {
+    text-align: center;
+    color: rgb(255, 255, 255);
+    font-size: 40px;
+    
+}
+
+.habilidades-box h4 {
+    text-align: center;
+    color: rgb(255, 255, 255);
+    font-size: 20px;
+    margin-top: 200px;
+    justify-content: flex-start;
+    height: 100%;
+    
+}
+
+.ferramentas {
+    background-image: linear-gradient(to right, #6fbaff, #8f9aff, #aa7fff, #c56aff, #e05aff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.habilidades-box {
+    display: flex;
+    border-radius: 20px;
+    box-shadow: 5px 5px 13px rgba(98, 170, 252, 0.29);
+    max-height: 400px;
+    width: 800px;
+    margin-top: 70px;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.habilidades-box h4 {
+    font-size: 20px;
+    margin: 10px;
+    text-align: center;
+   
+}
+
+.icons-row {
+    text-align: center;
+    margin: 10px;
+    color: white;
+    font-weight: bold;
+    letter-spacing: normal;
+    display: flex;
+    flex-direction: row;
+    margin-left: 100px;
+    justify-content: center;
+    gap: 60px;
+    margin-left: 35px;
+    margin-bottom: 150px;
+    
+}
+
+.text-icon {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    
+}
+.icon {
+    height: 100px ;
+    width: 100px;
+}
+
+section .habilidades img {
+    display: flex;
+    size: 50px;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+.projetos-box {
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    gap: 60px;
+    margin-top: 70px;
+    margin-left: 130px;
+    
+}
+
+.projeto1 {
+    display: flex;
+    border-radius: 20px;
+    width: 400px;
+    height: 500px;
+    border: 1px solid rgba(170, 96, 250, 0.372);
+    box-shadow: 9px 9px 14px rgba(121, 194, 254, 0.071);
+}
+
+.projeto2 {
+    display: flex;
+    border-radius: 20px;
+    box-shadow: 9px 9px 14px rgba(121, 194, 254, 0.071);
+    width: 400px;
+    height: 500px;
+    border: 1px solid rgba(170, 96, 250, 0.372);
+}
+
+.projeto3 {
+    display: flex;
+    border-radius: 20px;
+    box-shadow: 9px 9px 14px rgba(121, 194, 254, 0.071);
+    width: 400px;
+    height: 500px;
+    border: 1px solid rgba(170, 96, 250, 0.372);
+}
+
